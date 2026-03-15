@@ -1,0 +1,80 @@
+1️⃣ Linear DP (Foundation)
+
+These teach state transition thinking.
+
+House Robber
+
+House Robber II
+
+Decode Ways
+
+Best Time to Buy and Sell Stock II
+
+Why important:
+Many interview DP problems reduce to this pattern.
+
+2️⃣ Knapsack Pattern
+
+These test take / skip decisions.
+
+Partition Equal Subset Sum
+
+Target Sum
+
+Coin Change
+
+Coin Change II
+
+Very common in Amazon and Microsoft interviews.
+
+3️⃣ Subarray / Kadane Pattern
+
+These focus on maximum/minimum subarray logic.
+
+Maximum Subarray
+
+Maximum Product Subarray
+
+Important because many problems are Kadane variations.
+
+4️⃣ LIS Pattern
+
+Used in sequence optimization problems.
+
+Longest Increasing Subsequence
+
+Longest String Chain
+
+Very common Google / Meta interview problems.
+
+5️⃣ Grid DP
+
+These problems test path DP thinking.
+
+Unique Paths
+
+Minimum Path Sum
+
+Dungeon Game
+
+6️⃣ String DP
+
+These problems test 2-D DP thinking.
+
+Longest Common Subsequence
+
+Edit Distance
+
+Distinct Subsequences
+
+These are very frequently asked in Google / Meta interviews.
+
+7️⃣ Hard Interval DP
+
+These test advanced DP skills.
+
+Minimum Cost to Cut a Stick
+
+Burst Balloons
+
+These appear in Uber / Google / Meta interviews.
